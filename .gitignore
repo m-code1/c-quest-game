@@ -1,0 +1,7 @@
+# built program
+cquest
+cquest.exe
+*.o
+
+# your own progress
+cquest_save.txt
