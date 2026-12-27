@@ -10,6 +10,26 @@ Knowing C is what makes you strong: every topic you learn gives a bonus, code up
 shields of the five guardians only fall when you solve their program. Beat them all, wake the Great Compiler, finish the story.
 Your progress, stars, gems, best scores, achievements, hero and items are saved.
 
+## Gameplay
+<p align="center">
+  <img src="docs/gameplay.gif" width="640" alt="Short clip: the wizard solves a challenge, a gate opens, a bug is hit, and the knight fights the Segfault Dragon"><br>
+  <em>Explore, solve a challenge to open the gate, then break a guardian's shield with code.</em>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="docs/explore.png" alt="An archer shoots an arrow in Crystal Caves"><br><b>Explore</b><br>Five worlds with crates, levers, keys and bugs</td>
+    <td align="center" width="50%"><img src="docs/challenge.png" alt="A find the bug challenge about pointers"><br><b>Solve</b><br>Read, write and repair real C code</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/guardian.png" alt="A knight fights the Infinite Looper"><br><b>Fight</b><br>Guardians whose shields only fall to code</td>
+    <td align="center"><img src="docs/skills.png" alt="The C skills screen with 20 topics"><br><b>Learn</b><br>Every topic you learn makes your hero stronger</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><img src="docs/heroes.png" width="50%" alt="The character screen with five classes"><br><b>Choose your hero</b><br>Five classes, each with its own weapons and ability</td>
+  </tr>
+</table>
+
 ## Build and run
 You need a C compiler and raylib (5.x).
 
